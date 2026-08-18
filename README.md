@@ -1,66 +1,68 @@
 # Machine Learning Projects
 
-A collection of machine learning and deep learning projects covering
-regression, unsupervised learning, computer vision, and neural networks.
+A curated collection of machine learning and deep learning projects covering
+supervised learning, unsupervised learning, computer vision, and neural networks.
 
 ## 🚀 Projects
 
-| # | Project | Technique | Description |
+| # | Project | Technique | Focus |
 |---|---|---|---|
-| 01 | House Price Prediction | Linear Regression | Predict house prices using property-related features |
-| 02 | Customer Segmentation | K-Means Clustering | Segment customers based on purchasing behavior |
-| 03 | Cats vs Dogs Classification | HOG + SVM | Classify images using feature extraction and SVM |
-| 04 | Hand Gesture Recognition | CNN | Recognize hand gestures using deep learning |
+| 01 | [House Price Prediction](./01-house-price-prediction) | Linear Regression | Regression & price prediction |
+| 02 | [Customer Segmentation](./02-customer-segmentation) | K-Means Clustering | Unsupervised learning |
+| 03 | [Cats vs Dogs Classification](./03-cats-vs-dogs) | HOG + SVM | Image classification |
+| 04 | [Hand Gesture Recognition](./04-hand-gesture-recognition) | CNN | Deep learning & computer vision |
 
 ---
 
-## 📌 01. House Price Prediction
+## 📌 Project Details
+
+### 01. House Price Prediction
 
 **Technique:** Linear Regression
 
-A supervised learning project that predicts house prices from property-related
-features.
+A supervised learning project for predicting house prices using
+property-related features.
 
-**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Matplotlib
 
 [View Project →](./01-house-price-prediction)
 
 ---
 
-## 📌 02. Customer Segmentation
+### 02. Customer Segmentation
 
 **Technique:** K-Means Clustering
 
 An unsupervised learning project that groups customers based on their
-purchasing characteristics.
+purchasing characteristics to identify meaningful customer segments.
 
-**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Matplotlib
 
 [View Project →](./02-customer-segmentation)
 
 ---
 
-## 📌 03. Cats vs Dogs Classification
+### 03. Cats vs Dogs Classification
 
 **Technique:** HOG + Support Vector Machine
 
 An image classification project using Histogram of Oriented Gradients (HOG)
 for feature extraction and Support Vector Machine (SVM) for classification.
 
-**Tech Stack:** Python, OpenCV, Scikit-learn, NumPy
+**Tech Stack:** Python · OpenCV · Scikit-learn · NumPy
 
 [View Project →](./03-cats-vs-dogs)
 
 ---
 
-## 📌 04. Hand Gesture Recognition
+### 04. Hand Gesture Recognition
 
 **Technique:** Convolutional Neural Network (CNN)
 
 A deep learning project for recognizing hand gestures from images using a
-CNN-based classification model.
+CNN-based image classification model.
 
-**Tech Stack:** Python, TensorFlow/Keras, NumPy, OpenCV
+**Tech Stack:** Python · TensorFlow/Keras · NumPy · OpenCV
 
 [View Project →](./04-hand-gesture-recognition)
 
@@ -68,14 +70,29 @@ CNN-based classification model.
 
 ## 🛠️ Technologies
 
+### Programming
 - Python
+
+### Machine Learning
+- Scikit-learn
+- Regression
+- Clustering
+- Support Vector Machines
+
+### Deep Learning & Computer Vision
+- TensorFlow / Keras
+- OpenCV
+- HOG
+- Convolutional Neural Networks
+
+### Data & Visualization
 - NumPy
 - Pandas
 - Matplotlib
-- Scikit-learn
-- OpenCV
-- TensorFlow / Keras
+
+### Development
 - Jupyter Notebook
+- Git & GitHub
 
 ---
 
@@ -85,15 +102,35 @@ CNN-based classification model.
 MACHINE_LEARNING_PROJECTS/
 │
 ├── 01-house-price-prediction/
+│   ├── notebook
+│   ├── dataset
+│   └── README.md
+│
 ├── 02-customer-segmentation/
+│   ├── notebook
+│   ├── dataset
+│   └── README.md
+│
 ├── 03-cats-vs-dogs/
-└── 04-hand-gesture-recognition/
+│   ├── notebook
+│   ├── results
+│   └── README.md
+│
+├── 04-hand-gesture-recognition/
+│   ├── notebook
+│   ├── results
+│   └── README.md
+│
+└── README.md
 
 🎯 Purpose
 
 This repository brings together practical implementations of machine learning
-and deep learning techniques, ranging from classical regression and clustering
-to computer vision and neural-network-based classification.
+and deep learning techniques, progressing from classical regression and
+clustering to computer vision and neural-network-based classification.
+
+It serves as a portfolio of hands-on work with data preprocessing, model
+development, feature extraction, evaluation, and visualization.
 
 👨‍💻 Author
 
